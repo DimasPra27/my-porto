@@ -1,6 +1,6 @@
 {
   "name": "my-porto-project",
-  "homepage": "https://dimasprasetyo.com",
+  "homepage": "https://dimaspra27.github.io/my-porto/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,9 +9,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "add-domain": "echo dimasprasetyo.com > dist/CNAME",
     "predeploy": "npm run build",
-    "deploy": "npm run add-domain && gh-pages -d dist"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "emailjs-com": "^3.2.0",
